@@ -1,0 +1,26 @@
+{
+  "RNN": {
+    "validation_accuracy": 0.2465,
+    "validation_loss": 1.7206,
+    "parameters": 328581,
+    "training_seconds": 103.3
+  },
+  "LSTM": {
+    "validation_accuracy": 0.434,
+    "validation_loss": 1.382,
+    "parameters": 353349,
+    "training_seconds": 128.9
+  },
+  "GRU": {
+    "validation_accuracy": 0.469,
+    "validation_loss": 1.3535,
+    "parameters": 345285,
+    "training_seconds": 207.2
+  },
+  "_about": {
+    "dataset": "amazon-books-reviews.csv rebuilt by download_data.py: 20,000 reviews, 4,000 per star rating",
+    "split": "16,000 train / 4,000 validation, stratified, random_state=42",
+    "training": "5 epochs, batch 32, seed 42, Adam, sparse categorical crossentropy",
+    "note": "Validation scores from the demo's own run. results.csv holds the notebook's run on 19,773 reviews."
+  }
+}
